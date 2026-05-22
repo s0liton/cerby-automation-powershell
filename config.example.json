@@ -1,0 +1,22 @@
+{
+  "_comment": "Copy to config.json and edit. Relative secret paths resolve to this file's directory.",
+
+  "beyondTrust": {
+    "baseUrl": "https://ps.example.com/BeyondTrust/api/public/v3",
+    "runAsUser": "CORP\\bt-api-user",
+    "apiKeyFile": "api-key.secret",
+    "runAsPasswordFile": "runas-password.secret"
+  },
+
+  "cerbyConnectorPath": "cerby-connector",
+
+  "mappings": [
+    {
+      "systemName": "cerby-prod",
+      "accountName": "automationuser",
+      "cerbyUser": "automationuser@corp.example.com",
+      "durationMinutes": 120,
+      "reason": "Cerby Automation Server Credential Sync"
+    }
+  ]
+}
